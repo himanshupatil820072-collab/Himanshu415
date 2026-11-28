@@ -85,7 +85,7 @@ def default_reply_keyboard() -> ReplyKeyboardMarkup:
 
 MAIN_OWNER = 8042164127
 SUPER_ADMIN_NAME = "vijay Bhavsar"
-SUPER_ADMIN_LINK =
+SUPER_ADMIN_LINK ="https://t.me/Vijaybhau_bot"
 SUPER_ADMINS = [8042164127]
 
 BOT_TOKEN = "9170083278:AAEY-WaMHCo_bhZ52S9A8imM1S9oUNI9BcA"
